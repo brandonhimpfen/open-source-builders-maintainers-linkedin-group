@@ -1,1 +1,1 @@
-# open-source-builders-maintainers-linkedin-group
+# Open Source Builders & Maintainers LinkedIn Group
